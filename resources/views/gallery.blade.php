@@ -1,16 +1,16 @@
 @extends('layouts.app')
 
-@section('title', 'Galeri Sekolah — SMA Nusantara Cendekia')
+@section('title', 'Galeri Sekolah — SMK TI DWI GUNA')
 
 @section('content')
     <a class="skip-link" href="#galeri">Langsung ke galeri</a>
 
-    <header class="topbar">
-        <a class="brand" href="#atas" aria-label="SMA Nusantara Cendekia — kembali ke atas">
-            <span class="brand-mark" aria-hidden="true">NC</span>
+            <header class="topbar">
+        <a class="brand" href="#atas" aria-label="SMK TI DWI GUNA — kembali ke atas">
+            <img class="brand-mark" src="{{ asset('images/logo.png') }}" width="48" height="48" alt="Logo">
             <span class="brand-text">
-                <strong>SMA Nusantara Cendekia</strong>
-                <small>Galeri Sekolah</small>
+                <strong>SMK TI DWI GUNA</strong>
+                <small>SMK TI DWI GUNA</small>
             </span>
         </a>
         <nav class="topnav" aria-label="Navigasi utama">
@@ -24,10 +24,10 @@
         <section class="hero" aria-labelledby="hero-title">
             <div class="hero-inner">
                 <p class="eyebrow">Arsip visual · Tahun Ajaran 2026/2027</p>
-                <h1 id="hero-title">Ruang kecil tempat<br><em>cerita besar</em> tumbuh.</h1>
+                <h1 id="hero-title">Galeri sekolah<br><em>yang penuh kenangan</em>.</h1>
                 <p class="hero-lede">
                     Dari papan tulis yang penuh coretan hingga panggung yang penuh tepuk tangan —
-                    inilah keseharian warga SMA Nusantara Cendekia, direkam apa adanya.
+                    inilah keseharian warga SMK TI DWI GUNA, direkam apa adanya.
                 </p>
                 <dl class="hero-stats">
                     <div><dt>Momen</dt><dd id="stat-photos">{{ $photos->count() }}</dd></div>
@@ -106,16 +106,16 @@
     <footer class="site-footer" id="tentang">
         <div class="footer-grid">
             <div>
-                <span class="brand-mark" aria-hidden="true">NC</span>
-                <p class="footer-title">SMA Nusantara Cendekia</p>
-                <p class="footer-text">Jl. Cendekia Raya No. 12, Bandung 40123<br>Jawa Barat, Indonesia</p>
+                <img class="brand-mark" src="{{ asset('images/logo.png') }}" width="48" height="48" alt="Logo">
+                <p class="footer-title">SMK TI DWI GUNA</p>
+                <p class="footer-text">Jl. Raya Citayam, Jl. H. Dul No. 100, Bojong Pondok Terong, Kec. Cipayung, Kota Depok, Jawa Barat 16444<br>Email: smk.dwiguna@gmail.com</p>
             </div>
             <div>
                 <p class="footer-heading">Kunjungi</p>
                 <ul>
                     <li><a href="#galeri">Galeri foto</a></li>
-                    <li><a href="mailto:humas@nusantaracendekia.sch.id">humas@nusantaracendekia.sch.id</a></li>
-                    <li><a href="tel:+62221234567">(022) 123-4567</a></li>
+                    <li><a href="mailto:smk.dwiguna@gmail.com">smk.dwiguna@gmail.com</a></li>
+                    <li><a href="tel:+622122762733">(021) 2276-2733</a></li>
                 </ul>
             </div>
             <div>
@@ -127,7 +127,7 @@
             </div>
         </div>
         <div class="footer-bottom">
-            <span>&copy; {{ now()->year }} SMA Nusantara Cendekia</span>
+            <span>&copy; {{ now()->year }} SMK DWIGUNA</span>
             <span>Dibangun dengan Laravel {{ Illuminate\Foundation\Application::VERSION }}.</span>
         </div>
     </footer>

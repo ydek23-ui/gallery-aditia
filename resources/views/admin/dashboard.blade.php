@@ -8,15 +8,23 @@
 @endpush
 
 @section('content')
-    <header class="admin-bar">
+            <header class="admin-bar">
         <a class="brand" href="{{ route('gallery') }}">
-            <span class="brand-mark" aria-hidden="true">NC</span>
+            <img class="brand-mark" src="{{ asset('images/logo.png') }}" width="48" height="48" alt="Logo">
             <span class="brand-text">
-                <strong>SMA Nusantara Cendekia</strong>
+                <strong>SMK TI DWI GUNA</strong>
                 <small>Panel Admin</small>
             </span>
         </a>
         <div class="admin-bar-actions">
+            <a class="admin-user" href="{{ route('admin.profile') }}">
+                @if (auth()->user()->avatar_url)
+                    <img class="admin-avatar" src="{{ auth()->user()->avatar_url }}" alt="" width="34" height="34">
+                @else
+                    <span class="admin-avatar admin-avatar-fallback" aria-hidden="true">{{ auth()->user()->avatar_initial }}</span>
+                @endif
+                <span>Profil</span>
+            </a>
             <a class="ghost-btn" href="{{ route('gallery') }}">Lihat galeri</a>
             <form method="POST" action="{{ route('admin.logout') }}">
                 @csrf

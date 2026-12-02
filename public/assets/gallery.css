@@ -87,17 +87,12 @@ a { color: inherit; }
 }
 
 .brand-mark {
-    display: grid;
-    place-items: center;
+    display: block;
     width: 48px;
     height: 48px;
     flex: none;
-    border-radius: 11px;
-    background: var(--ink);
-    color: var(--gold);
-    font-family: var(--serif);
-    font-size: 1.15rem;
-    letter-spacing: 0.04em;
+    object-fit: contain;
+    filter: drop-shadow(0 3px 6px rgba(24, 32, 43, 0.16));
 }
 
 .brand-text { display: flex; flex-direction: column; line-height: 1.3; }

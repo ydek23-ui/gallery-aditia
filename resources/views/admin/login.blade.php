@@ -11,7 +11,7 @@
     <main class="login-wrap">
         <div class="login-card">
             <a class="brand" href="{{ route('gallery') }}">
-                <span class="brand-mark" aria-hidden="true">NC</span>
+                <img class="brand-mark" src="{{ asset('images/logo.png') }}" width="48" height="48" alt="Logo">
                 <span class="brand-text">
                     <strong>SMA Nusantara Cendekia</strong>
                     <small>Panel Admin</small>

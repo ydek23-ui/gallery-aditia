@@ -277,6 +277,94 @@
 .comment-admin-main .comment-admin-photo { font-size: 0.8rem; color: var(--ink-soft); }
 .comment-admin-row form { margin: 0; flex: none; }
 
+/* ---------------- Profil admin ---------------- */
+
+.profile-main { max-width: 1080px; }
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: minmax(240px, 320px) minmax(0, 1fr);
+    gap: 1.75rem;
+    align-items: start;
+}
+
+.profile-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    text-align: center;
+}
+
+.avatar-preview {
+    display: grid;
+    place-items: center;
+    width: 172px;
+    height: 172px;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background: var(--accent-soft);
+    overflow: hidden;
+}
+.avatar-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.avatar-fallback {
+    font-family: var(--serif);
+    font-size: 4.2rem;
+    line-height: 1;
+    color: var(--accent);
+}
+
+.profile-identity h1 {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 1.7rem;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+.profile-identity p {
+    margin: 0.2rem 0 0.6rem;
+    color: var(--ink-soft);
+    font-size: 0.92rem;
+    overflow-wrap: anywhere;
+}
+.profile-hint { margin: 0; }
+
+.admin-user {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.25rem 0.85rem 0.25rem 0.3rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--ink);
+    font-size: 0.87rem;
+    text-decoration: none;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+.admin-user:hover { border-color: var(--ink); }
+.admin-user[aria-current="page"] { border-color: var(--ink); background: var(--paper); }
+
+.admin-avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex: none;
+}
+.admin-avatar-fallback {
+    display: inline-grid;
+    place-items: center;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-family: var(--serif);
+    font-size: 1rem;
+}
+
 /* ---------------- Login ---------------- */
 
 .login-wrap {
@@ -347,6 +435,7 @@
 
 @media (max-width: 1100px) {
     .admin-grid { grid-template-columns: minmax(0, 1fr); }
+    .profile-grid { grid-template-columns: minmax(0, 1fr); }
     .photo-list { max-height: none; }
 }
 

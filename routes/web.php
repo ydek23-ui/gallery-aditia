@@ -35,4 +35,7 @@ Route::middleware(['auth', 'is_admin'])->prefix('admin')->group(function () {
     Route::delete('/comments/{comment}', [CommentController::class, 'destroy'])->name('admin.comments.destroy');
 
     Route::post('/logout', [AuthController::class, 'logout'])->name('admin.logout');
+
+    Route::get('/profil', [AuthController::class, 'showProfile'])->name('admin.profile');
+    Route::put('/profil', [AuthController::class, 'updateProfile'])->name('admin.profile.update');
 });
